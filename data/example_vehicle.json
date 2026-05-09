@@ -1,0 +1,20 @@
+[
+    {
+        "CompanyName": "Example Company",
+        "Plate": "ABC123",
+        "Date": "2025-05-03",
+        "Address": "Carrera 123",
+        "City": "Bogota",
+        "State": "Cundinamarca",
+        "CardCode": "C00125142",
+        "MachineType": "Excavator",
+        "VehicleLine": "X-Line",
+        "Brand": "CAT",
+        "ChassisSerial": "CH123456",
+        "EngineSerial": "EN654321",
+        "ActivationDate": "2024-01-15",
+        "UnitType": "GPS",
+        "UnitSerial": "GPS987654",
+        "Imei": "123456789012345"
+    }
+]
