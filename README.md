@@ -21,12 +21,16 @@ using JSON data and a DOCX template.
 
 ```bash
 pip install -r requirements.txt
+```
+
 ---
 
 ## Run project
 
 ```bash
 python main.py
+```
+
 ---
 
 ## Notes
